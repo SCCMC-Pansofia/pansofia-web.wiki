@@ -6,8 +6,8 @@
 | --- | --- |
 | **Instituição** | FATEC Santos – Rubens Lara |
 | **Curso** | ADS – Análise e Desenvolvimento de Sistemas |
-| **Projeto Integrador I** | Professora Rosemeire |
-| **Projeto Integrador II** | Prof. Márcio André Ferreira Pereira |
+| **Projeto Integrador I** | Prof.ª Rosemeire |
+| **Projeto Integrador II** | Prof. Danilo dos Santos Bezerra |
 | **Empresa parceira** | Sebo Pansofia |
 
 ## Integrantes

@@ -15,13 +15,13 @@ A LGPD (Lei Geral de Proteção de Dados, Lei nº 13.709/2018) tem como objetivo
 
 | Dado coletado | Armazenado em | Finalidade da coleta | Base legal (Art. 7º da LGPD) |
 | --- | --- | --- | --- |
-| Nome e CPF | Banco de dados (`users`) | Emissão de documentos fiscais, quando exigida, e identificação do comprador | Execução de contrato |
-| E-mail | Banco de dados (`users`) | Autenticação da conta e envio de atualizações relacionadas ao pedido | Execução de contrato, quando necessária à finalidade |
-| Endereço | Banco de dados (`users`) | Logística e entrega física dos livros do sebo | Execução de contrato |
-| Telefone | Banco de dados (`users`) | Envio de comunicações promocionais, mediante hipótese legal aplicável | Consentimento por interação direta (*opt-in*) |
+| Nome e CPF | Banco de dados (tabela `Usuario`) | Emissão de documentos fiscais, quando exigida, e identificação do comprador | Execução de contrato |
+| E-mail | Banco de dados (tabela `Usuario`) | Autenticação da conta e envio de atualizações relacionadas ao pedido | Execução de contrato, quando necessária à finalidade |
+| Endereço | Banco de dados (tabela `Usuario`) | Logística e entrega física dos livros do sebo | Execução de contrato |
+| Telefone | Banco de dados (tabela `Usuario`) | Envio de comunicações promocionais, mediante hipótese legal aplicável | Consentimento por interação direta (*opt-in*) |
 
 *Quadro 5: Data Mapping — dados coletados dos usuários do sistema. Fonte: elaborado pelos autores.*
-<!-- REVISAR: no relatório original, as colunas "Banco de dados" e "Finalidade" estavam com texto duplicado ("Banco de dados (users) Emissão de documentos..."). Aqui foram normalizadas. -->
+<!-- REVISAR: a tabela `users` do relatório passou a se chamar `Usuario` no modelo (ver Banco de Dados). No relatório original, as colunas "Banco de dados" e "Finalidade" estavam com texto duplicado ("Banco de dados (users) Emissão de documentos..."). Aqui foram normalizadas. -->
 
 ### Papéis previstos na LGPD
 

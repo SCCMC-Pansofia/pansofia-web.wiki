@@ -12,6 +12,7 @@ Bem-vindo(a) à wiki do projeto! Aqui está reunida toda a documentação do **S
 | **Curso** | ADS – Análise e Desenvolvimento de Sistemas |
 | **Disciplinas** | Projeto Integrador I (ADS I) e Projeto Integrador II (ADS II) |
 | **Protótipo (Figma)** | [Wireframe Pansofia](https://www.figma.com/site/hR2ychY2P7IqeQ2tr6U21q/Wireframe-Pansofia) |
+| **Repositório do código** | [SCCMC-Pansofia/pansofia-web](https://github.com/SCCMC-Pansofia/pansofia-web) |
 
 ## O que o sistema se propõe a resolver
 
@@ -47,7 +48,7 @@ Legenda: ✅ completo · 🚧 em andamento · 📝 a fazer
 | [Modelagem Lógica](Modelagem-Logica) | Fluxogramas das principais funcionalidades | ✅ |
 | [Protótipos](Prototipos) | Protótipo de baixa fidelidade (telas públicas e painel administrativo) | ✅ |
 | [Front-End](Front-End) | Responsabilidades de HTML, CSS e JavaScript | 🚧 |
-| [Banco de Dados](Banco-de-Dados) | MER, dicionário de dados, modelo físico e DDL | 📝 |
+| [Banco de Dados](Banco-de-Dados) | Modelo conceitual (entidades, atributos, relacionamentos e cardinalidades); dicionário de dados, modelo físico e DDL a fazer | 🚧 |
 | [Segurança e LGPD](Seguranca-e-LGPD) | Plano de segurança e proteção de dados | 🚧 |
 | [Resultados e Considerações Finais](Resultados-e-Consideracoes-Finais) | Testes, feedback, melhorias e conclusões | 🚧 |
 | [Referências e Apêndices](Referencias-e-Apendices) | Bibliografia e anexos | 🚧 |
