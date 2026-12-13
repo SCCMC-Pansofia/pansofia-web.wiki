@@ -13,6 +13,7 @@ A plataforma é um ambiente único com níveis de acesso diferenciados (Internet
 
 ```mermaid
 erDiagram
+    direction LR
     TIPO_MIDIA ||--o{ MIDIA : "classifica"
     FUNCIONARIO ||--o{ MIDIA : "cadastra"
     FORNECEDOR |o--o{ MIDIA : "fornece"
